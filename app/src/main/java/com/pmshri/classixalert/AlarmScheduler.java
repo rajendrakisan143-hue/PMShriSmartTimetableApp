@@ -22,6 +22,8 @@ public final class AlarmScheduler {
     public static String advanceKey(String id){ return "advance_"+id; }
     public static String addressKey(String teacher){ return "address_"+teacher; }
     public static String classVoiceKey(String teacher){ return "class_voice_"+teacher; }
+    public static String pronunciationKey(String teacher){ return "pronunciation_"+teacher; }
+    public static String classPronunciationKey(String teacher){ return "class_pronunciation_"+teacher; }
     public static SharedPreferences prefs(Context c){ return c.getSharedPreferences(PREF,Context.MODE_PRIVATE); }
 
     public static synchronized void scheduleNext(Context context) {
@@ -84,11 +86,15 @@ public final class AlarmScheduler {
         SharedPreferences p=prefs(c); StringBuilder b=new StringBuilder();
         if(profile.startsWith("teacher:")){
             TimetableData.Entry e=list.get(0); String address=p.getString(addressKey(e.teacher),TimetableData.defaultTeacherVoice(e.teacher));
+            String pronunciation=p.getString(pronunciationKey(e.teacher),"");
+            if(!pronunciation.isEmpty()) address=address.replace(TimetableData.nice(e.teacher),pronunciation).replace(e.teacher,pronunciation);
             return address+", your next period, "+TimetableData.ordinal(period)+" period, Class "+TimetableData.classWord(e.clazz)+" – "+TimetableData.subjectName(e.subject)+".";
         }
         for(TimetableData.Entry e:list){
             if(b.length()>0)b.append(" ");
             String label=p.getString(classVoiceKey(e.teacher),TimetableData.nice(e.teacher.split("\\s+")[0])+" Sir");
+            String pronunciation=p.getString(classPronunciationKey(e.teacher),"");
+            if(!pronunciation.isEmpty()) label=pronunciation;
             b.append("Class ").append(TimetableData.classWord(e.clazz)).append(". ").append(TimetableData.ordinal(period)).append(" period. ").append(TimetableData.subjectName(e.subject)).append(" by ").append(label).append(".");
         }
         return b.toString();
