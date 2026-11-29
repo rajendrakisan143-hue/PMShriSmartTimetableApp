@@ -1,0 +1,3548 @@
+{
+  "source": "TIME TABLE SESSION II (2026-27) - III.xlsx | Teacher Wise sheet",
+  "days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "periodStart": [
+    "10:15",
+    "11:00",
+    "11:45",
+    "12:30",
+    "13:45",
+    "14:30",
+    "15:15"
+  ],
+  "periodEnd": [
+    "11:00",
+    "11:45",
+    "12:30",
+    "13:15",
+    "14:30",
+    "15:15",
+    "16:00"
+  ],
+  "lunch": "13:15-13:45",
+  "teachers": [
+    "PUNAM HORO",
+    "SMRUTIRANJAN BEHERA",
+    "PRIYABRATA BHOI",
+    "RAJENDRA KISHAN",
+    "MINAKETAN MEHER",
+    "SUKANTA BEHERA",
+    "LILIMA PRADHAN",
+    "SANKARSHAN PANDA",
+    "SAMARA TIRKEY",
+    "NIRANJAN SAHU",
+    "UMESH CHANDRA PATRA",
+    "KAMAL LOCHAN MAHANTA",
+    "PURNIMA KISHAN",
+    "JIRA NAIK",
+    "BABITA NAIK",
+    "PRITAM PRADHAN",
+    "ABHISHEKA BEHERA",
+    "KANHU CHARAN MAHANTA"
+  ],
+  "entries": [
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 10,
+      "subject": "SCP",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 10,
+      "subject": "JIGYANSA",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 9,
+      "subject": "SCP",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 10,
+      "subject": "SCP",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 10,
+      "subject": "SCP",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 9,
+      "subject": "SCP",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 9,
+      "subject": "SCP",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 9,
+      "subject": "SCP",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 9,
+      "subject": "JIGYANSA",
+      "teacher": "PUNAM HORO"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 8,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 9,
+      "subject": "SCL",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 7,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 8,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 4,
+      "subject": "READ",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 10,
+      "subject": "SCL",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 7,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 8,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 9,
+      "subject": "SCL",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 7,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 8,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 9,
+      "subject": "SCL",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 7,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 10,
+      "subject": "SCL",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 8,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 7,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 7,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 8,
+      "subject": "SCI",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 10,
+      "subject": "SCL",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 3,
+      "subject": "SISUSAVA",
+      "teacher": "SMRUTIRANJAN BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 10,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 6,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 8,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 3,
+      "subject": "PE",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 10,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 6,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 8,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 10,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 6,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 8,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 3,
+      "subject": "PE",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 10,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 6,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 8,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 3,
+      "subject": "PE",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 10,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 6,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 8,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 3,
+      "subject": "PE",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 10,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 6,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 8,
+      "subject": "MATH",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 10,
+      "subject": "KAUSHALI",
+      "teacher": "PRIYABRATA BHOI"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 7,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 4,
+      "subject": "ART",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 9,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 6,
+      "subject": "SCI",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 7,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 4,
+      "subject": "ART",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 6,
+      "subject": "SCI",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 9,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 7,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 9,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 6,
+      "subject": "SCI",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 4,
+      "subject": "ART",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 7,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 9,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 6,
+      "subject": "SCI",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 7,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 9,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 4,
+      "subject": "ART",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 6,
+      "subject": "SCI",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 5,
+      "subject": "READ",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 7,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 9,
+      "subject": "MATH",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 6,
+      "subject": "SCI",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 5,
+      "subject": "SISUSAVA",
+      "teacher": "RAJENDRA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 9,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 10,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 8,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 9,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 10,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 3,
+      "subject": "ART",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 9,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 10,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 3,
+      "subject": "ART",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 9,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 3,
+      "subject": "ART",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 10,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 8,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 9,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 3,
+      "subject": "ART",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 8,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 10,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 9,
+      "subject": "SRUJANI",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 9,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 10,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 8,
+      "subject": "ENG",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 8,
+      "subject": "SISUSAVA",
+      "teacher": "MINAKETAN MEHER"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 8,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 9,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 10,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 8,
+      "subject": "ART",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 8,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 9,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 8,
+      "subject": "ART",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 8,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 9,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 10,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 8,
+      "subject": "ART",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 8,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 9,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 10,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 10,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 10,
+      "subject": "SRUJANI",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 8,
+      "subject": "ART",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 9,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 10,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 10,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 9,
+      "subject": "ODIA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 4,
+      "subject": "SISUSAVA",
+      "teacher": "SUKANTA BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 10,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 7,
+      "subject": "ART",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 8,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 9,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 10,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 9,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 8,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 7,
+      "subject": "ART",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 10,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 7,
+      "subject": "ART",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 9,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 8,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 10,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 9,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 8,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 10,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 7,
+      "subject": "ART",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 9,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 8,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 8,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 9,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 10,
+      "subject": "SSC",
+      "teacher": "LILIMA PRADHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 6,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 8,
+      "subject": "HIN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 10,
+      "subject": "HIN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 7,
+      "subject": "SSC",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 8,
+      "subject": "HIN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 10,
+      "subject": "HIN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 7,
+      "subject": "SSC",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 5,
+      "subject": "LIB",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 4,
+      "subject": "LIB",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 8,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 10,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 7,
+      "subject": "SSC",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 10,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 7,
+      "subject": "SSC",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 3,
+      "subject": "LIB",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 7,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 6,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 7,
+      "subject": "SSC",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 7,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 6,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 7,
+      "subject": "SAN",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 7,
+      "subject": "SSC",
+      "teacher": "SANKARSHAN PANDA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 6,
+      "subject": "SAN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 8,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 10,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 8,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 10,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 6,
+      "subject": "VOC",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 8,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 10,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 6,
+      "subject": "VOC",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 10,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 6,
+      "subject": "VOC",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 7,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 6,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 6,
+      "subject": "VOC",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 7,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 6,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 7,
+      "subject": "HIN",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 3,
+      "subject": "READ",
+      "teacher": "SAMARA TIRKEY"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 4,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 5,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 6,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 7,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 4,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 8,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 6,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 9,
+      "subject": "KRI",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 7,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 6,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 5,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 10,
+      "subject": "KRIDANG",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 4,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 7,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 8,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 9,
+      "subject": "KRI",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 4,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 8,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 5,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 10,
+      "subject": "KRIDANGA",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 3,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 4,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 5,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 6,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 7,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 8,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 9,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 10,
+      "subject": "DRIIL",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 5,
+      "subject": "PE",
+      "teacher": "NIRANJAN SAHU"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 6,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 7,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 4,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 6,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 7,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 7,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 4,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 6,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 6,
+      "subject": "ART",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 4,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 7,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 6,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 7,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 6,
+      "subject": "ART",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 4,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 6,
+      "subject": "ART",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 7,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 4,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 7,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 4,
+      "subject": "ODIA",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 4,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 4,
+      "subject": "EVS",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 7,
+      "subject": "ENG",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 6,
+      "subject": "ART",
+      "teacher": "UMESH CHANDRA PATRA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 2,
+      "subject": "EVS",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 2,
+      "subject": "ART",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 2,
+      "subject": "EVS",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 2,
+      "subject": "ART",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 2,
+      "subject": "EVS",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 2,
+      "subject": "ART",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 2,
+      "subject": "READ",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 2,
+      "subject": "EVS",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 2,
+      "subject": "READ",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 2,
+      "subject": "EVS",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 2,
+      "subject": "EVS",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 2,
+      "subject": "MATH",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 2,
+      "subject": "ODIA",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 2,
+      "subject": "ART",
+      "teacher": "KAMAL LOCHAN MAHANTA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 1,
+      "subject": "EVS",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 1,
+      "subject": "PE",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 1,
+      "subject": "ART",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 1,
+      "subject": "READ",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 1,
+      "subject": "PE",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 1,
+      "subject": "EVS",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 1,
+      "subject": "ART",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 1,
+      "subject": "EVS",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 1,
+      "subject": "PE",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 1,
+      "subject": "EVS",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 1,
+      "subject": "ART",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 1,
+      "subject": "PE",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 1,
+      "subject": "EVS",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 1,
+      "subject": "PE",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 1,
+      "subject": "READ",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 1,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 1,
+      "subject": "ODIA",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 1,
+      "subject": "MATH",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 1,
+      "subject": "ART",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 1,
+      "subject": "PE",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 1,
+      "subject": "EVS",
+      "teacher": "PURNIMA KISHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 5,
+      "subject": "ENG",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 5,
+      "subject": "ENG",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 5,
+      "subject": "ENG",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 6,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 5,
+      "subject": "ENG",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 5,
+      "subject": "ENG",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 5,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 5,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 3,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 5,
+      "subject": "ENG",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 3,
+      "subject": "ODIA",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 4,
+      "subject": "MATH",
+      "teacher": "JIRA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 1,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 2,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 6,
+      "subject": "ODIA",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 6,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 6,
+      "subject": "SSC",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 1,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 2,
+      "class": 5,
+      "subject": "ART",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 6,
+      "subject": "ODIA",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 4,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 6,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 6,
+      "subject": "SSC",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 1,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 6,
+      "subject": "SSC",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 1,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 3,
+      "class": 6,
+      "subject": "ODIA",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 5,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 6,
+      "class": 5,
+      "subject": "ART",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 6,
+      "subject": "SSC",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 1,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 5,
+      "subject": "ART",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 6,
+      "subject": "ODIA",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 6,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 6,
+      "subject": "SSC",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 5,
+      "subject": "MATH",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 3,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 4,
+      "class": 6,
+      "subject": "SSC",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 5,
+      "subject": "EVS",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 5,
+      "subject": "ART",
+      "teacher": "BABITA NAIK"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 3,
+      "class": 3,
+      "subject": "ENG",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 9,
+      "subject": "AUTO",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 3,
+      "subject": "ENG",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 9,
+      "subject": "AUTO",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 2,
+      "class": 3,
+      "subject": "ENG",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 4,
+      "class": 8,
+      "subject": "VOC",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 9,
+      "subject": "AUTO",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 2,
+      "class": 3,
+      "subject": "ENG",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 8,
+      "subject": "VOC",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 2,
+      "class": 8,
+      "subject": "VOC",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 3,
+      "class": 3,
+      "subject": "ENG",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 9,
+      "subject": "AUTO",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 3,
+      "class": 8,
+      "subject": "VOC",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 5,
+      "class": 3,
+      "subject": "ENG",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 6,
+      "subject": "SISUSAVA",
+      "teacher": "PRITAM PRADHAN"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 4,
+      "class": 7,
+      "subject": "VOC",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 5,
+      "class": 9,
+      "subject": "BFSI",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 2,
+      "subject": "PE",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 3,
+      "class": 7,
+      "subject": "VOC",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 5,
+      "class": 9,
+      "subject": "BFSI",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 2,
+      "subject": "PE",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 3,
+      "class": 7,
+      "subject": "VOC",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 5,
+      "class": 9,
+      "subject": "BFSI",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 2,
+      "subject": "PE",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 4,
+      "class": 7,
+      "subject": "VOC",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 3,
+      "dayName": "Thursday",
+      "period": 7,
+      "class": 2,
+      "subject": "PE",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 4,
+      "class": 9,
+      "subject": "BFSI",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 4,
+      "dayName": "Friday",
+      "period": 7,
+      "class": 2,
+      "subject": "PE",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 2,
+      "class": 2,
+      "subject": "PE",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 7,
+      "class": 7,
+      "subject": "SISUSAVA",
+      "teacher": "ABHISHEKA BEHERA"
+    },
+    {
+      "day": 0,
+      "dayName": "Monday",
+      "period": 7,
+      "class": 9,
+      "subject": "ROB",
+      "teacher": "KANHU CHARAN MAHANTA"
+    },
+    {
+      "day": 1,
+      "dayName": "Tuesday",
+      "period": 7,
+      "class": 10,
+      "subject": "ROB",
+      "teacher": "KANHU CHARAN MAHANTA"
+    },
+    {
+      "day": 2,
+      "dayName": "Wednesday",
+      "period": 7,
+      "class": 9,
+      "subject": "ROB",
+      "teacher": "KANHU CHARAN MAHANTA"
+    },
+    {
+      "day": 5,
+      "dayName": "Saturday",
+      "period": 6,
+      "class": 10,
+      "subject": "ROB",
+      "teacher": "KANHU CHARAN MAHANTA"
+    }
+  ]
+}
